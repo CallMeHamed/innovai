@@ -4,7 +4,7 @@ import TEXT from '../Texts/Text'
 function Hero() {
   return (
     <section className="hero d-flex justify-content-end">
-      <div className="hero-overlay">
+      <div className="hero-overlay me-5">
         <div className="hero-content">
           <h1 className='d-flex justify-content-end'>{TEXT.hero.title}</h1>
           <p>
