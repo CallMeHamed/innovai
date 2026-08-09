@@ -1,0 +1,53 @@
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Optional dark overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    width: 700px;
+    max-width: 90%;
+
+    padding: 3rem;
+
+    border-radius: 20px;
+
+    /* Glass effect */
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255,255,255,0.25);
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,.3);
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin: 1.5rem 0;
+    color: rgba(255,255,255,.9);
+}
