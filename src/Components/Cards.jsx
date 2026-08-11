@@ -1,45 +1,26 @@
+import '../Style/cards.css';
+import { Link } from 'react-router-dom';
 
-import '../Style/cards.css'
-import ai from '../Images/ai.jpeg'
-import cybersecurity from '../Images/cybersecurity.jpg'
-import robotics from '../Images/robotics.jpeg'
-import stem from '../Images/STEM.jpg'
-
-function Cards() {
-  const cards = [
-    {
-      id: 'مسابقات الذكاء الاصطناعي',
-      image: ai,
-    },
-    {
-      id: 'الأمن السيبراني',
-      image: cybersecurity,
-    },
-    {
-      id: 'الروبوتات',
-      image: robotics,
-    },
-    {
-      id: 'STEM',
-      image: stem,
-    },
-  ]
-
+function Cards({ cards, basePath = '/files' }) {
   return (
-    <section className="cards-section">
-      <h2 className="cards-title">المجالات المتاحة</h2>
-      <div className="content-grid">
-        {cards.map((card) => (
-          <article key={card.id} className="card-body">
-            <img src={card.image} alt={card.id} className="card-image" />
-            <div className="card-caption">
-              <h3>{card.id}</h3>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  )
+    <div className="cards-container">
+      {cards.map((card) => (
+        <Link
+          key={card.url}
+          className="card-link"
+          to={`${basePath}/${card.url}`}
+        >
+          <img src={card.image} alt={card.title} />
+
+          <h3>{card.title}</h3>
+
+          {card.description && (
+            <p>{card.description}</p>
+          )}
+        </Link>
+      ))}
+    </div>
+  );
 }
 
-export default Cards
+export default Cards;

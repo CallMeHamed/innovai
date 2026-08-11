@@ -5,7 +5,7 @@ import TEXT from '../Texts/Text.jsx'
 
 function Header() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark">
+    <nav className="navbar navbar-expand-lg navbar-dark sticky-top" style={{ backgroundColor: '#7b7a7a2b' }}>
       <div className="container">
         <Link className="navbar-brand" to="/">
           <img

@@ -6,7 +6,7 @@ function Hero() {
     <section className="hero d-flex justify-content-end">
       <div className="hero-overlay me-5">
         <div className="hero-content">
-          <h1 className='d-flex justify-content-end'>{TEXT.hero.title}</h1>
+          <h3 className='d-flex justify-content-end'>{TEXT.hero.title}</h3>
           <p>
             {TEXT.hero.whoAreWe}
           </p>
